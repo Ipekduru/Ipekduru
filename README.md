@@ -53,8 +53,8 @@ a3f9c21 (HEAD) Intertech – DenizBank · Infrastructure & Systems Engineering I
 | NAME | STATUS | WHAT IT DOES | STACK |
 |---|---|---|---|
 | [k8s-monitoring-lab](https://github.com/Ipekduru/intertech-kubernetes-lab) | `Running` | Two .NET microservices on a Kind cluster, monitored with Prometheus & Grafana | Docker · Kind · Helm · Prometheus · Grafana |
-| Firewall_Project (FWLens) | `Building` | Checks firewall configs against CIS benchmarks, finds broad rules and rule shadowing, explains findings with an LLM | Python |
-| sdn-enterprise-net | `Building` | Enterprise network in Mininet: OpenFlow routing, load balancing, link failover | Mininet · OpenFlow · POX |
+| Firewall_Project (FWLens) | [](https://github.com/Ipekduru/Firewall_Project.git) | Checks firewall configs against CIS benchmarks, finds broad rules and rule shadowing, explains findings with an LLM | Python |
+| sdn-enterprise-net | [`Build`](https://github.com/Ipekduru/SDN_Project.git) | Enterprise network in Mininet: OpenFlow routing, load balancing, link failover | Mininet · OpenFlow · POX |
 | [online-learning-platform](https://github.com/online-courses-grup8/Backend) | `Completed` | 4-person Scrum project; REST backend, Docker, Azure DevOps CI/CD (build, test, deploy) | Django · PostgreSQL · Docker · Azure |
 | [fx-rate-aggregator](https://github.com/Ipekduru/fx-rate-aggregator) | `Completed` | Real-time FX rate aggregation and cross-rate calculation | .NET · Apache Kafka |
 
